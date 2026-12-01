@@ -65,6 +65,8 @@ IA também pode modelar por você, pelo protocolo MCP.
 - Exportar GLB, com a cena inteira ou só a seleção (testado no Godot 4.7)
 - Servidor MCP local, para um agente de IA montar modelos no editor
 
+**[Baixar no CodePlay](https://codeplay.com.br/aplicativos/90621ce3-f861-4f74-b9ee-486569db30e9/assets-studio-maker?utm_source=github&utm_medium=referral&utm_campaign=assets-studio-maker)** · [Guia passo a passo](https://codeplay.com.br/guias/criar-cenario-3d-e-importar-glb-na-godot?utm_source=github&utm_medium=referral&utm_campaign=assets-studio-maker)
+
 ## Baixar e instalar
 
 O instalador para Windows sai na página de [versões](https://github.com/Codeplay77/Assets-Studio-Maker/releases)
